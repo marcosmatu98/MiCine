@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>MiCine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <div class="logo"><span class="play"></span>MiCine</div>
+    <nav id="tabs">
+      <button class="tab f" data-tab="live">Directo</button>
+      <button class="tab f" data-tab="movies">Películas</button>
+      <button class="tab f" data-tab="series">Series</button>
+      <button class="tab f" data-tab="search">Buscar</button>
+      <button class="tab f" data-tab="mine">Mi lista</button>
+      <button class="tab f" data-tab="settings">Ajustes</button>
+    </nav>
+    <div id="srcname"></div>
+  </header>
+  <main id="view"></main>
+  <div id="overlay" hidden></div>
+  <div id="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
